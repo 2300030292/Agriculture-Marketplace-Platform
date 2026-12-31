@@ -1,0 +1,4 @@
+com\agrimarket\farmer\Farmer.class
+com\agrimarket\farmer\FarmerRepository.class
+com\agrimarket\farmer\FarmerServiceApplication.class
+com\agrimarket\farmer\FarmerController.class

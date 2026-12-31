@@ -1,0 +1,4 @@
+com\agrimarket\inventory\Inventory.class
+com\agrimarket\inventory\InventoryController.class
+com\agrimarket\inventory\InventoryRepository.class
+com\agrimarket\inventory\InventoryServiceApplication.class

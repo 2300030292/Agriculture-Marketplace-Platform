@@ -1,0 +1,10 @@
+com\agrimarket\auth\UserRepository.class
+com\agrimarket\auth\AuthController$SecurityConfig.class
+com\agrimarket\auth\JwtService.class
+com\agrimarket\auth\AuthController$LoginRequest.class
+com\agrimarket\auth\AuthController$AuthResponse.class
+com\agrimarket\auth\AuthServiceApplication.class
+com\agrimarket\auth\User.class
+com\agrimarket\auth\AuthController$RegisterRequest.class
+com\agrimarket\auth\AuthController.class
+com\agrimarket\auth\Role.class

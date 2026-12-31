@@ -1,0 +1,4 @@
+com\agrimarket\order\OrderRepository.class
+com\agrimarket\order\OrderController.class
+com\agrimarket\order\OrderServiceApplication.class
+com\agrimarket\order\Order.class

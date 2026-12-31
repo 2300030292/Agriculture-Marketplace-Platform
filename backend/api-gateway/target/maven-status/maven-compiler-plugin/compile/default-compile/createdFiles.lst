@@ -1,0 +1,2 @@
+com\agrimarket\gateway\ApiGatewayApplication.class
+com\agrimarket\gateway\JwtAuthFilter.class

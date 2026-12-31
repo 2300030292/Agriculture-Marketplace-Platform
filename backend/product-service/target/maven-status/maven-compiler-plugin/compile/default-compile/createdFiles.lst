@@ -1,0 +1,4 @@
+com\agrimarket\product\ProductServiceApplication.class
+com\agrimarket\product\ProductController.class
+com\agrimarket\product\Product.class
+com\agrimarket\product\ProductRepository.class
